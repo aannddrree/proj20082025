@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lâmpada Acender/Apagar</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 50px;
+    }
+    img {
+      width: 150px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Controle da Luz</h1>
+  
+  <!-- Imagem inicial da lâmpada apagada -->
+  <img id="lampada" src="https://www.w3schools.com/js/pic_bulboff.gif" alt="Lâmpada">
+
+  <br>
+  <button onclick="acender()">Acender</button>
+  <button onclick="apagar()">Apagar</button>
+  <button onclick="toggleLampada()">Alternar</button>
+
+  <script>
+    const lampada = document.getElementById("lampada");
+    let ligada = false;
+
+    function acender() {
+      lampada.src = "https://www.w3schools.com/js/pic_bulbon.gif";
+      ligada = true;
+    }
+
+    function apagar() {
+      lampada.src = "https://www.w3schools.com/js/pic_bulboff.gif";
+      ligada = false;
+    }
+
+
+    function toggleLampada() {
+      if (ligada) {
+        apagar();
+      } else {
+        acender();
+      }
+    }
+  </script>
+
+</body>
+</html>
